@@ -358,6 +358,19 @@ footer ul a{transition:.2s}
   .brand b{font-size:.9rem}
   .brand img{height:46px}
 }
+/* director */
+.director{background:var(--bg)}
+.dm-card{background:#fff;border-radius:var(--radius);box-shadow:var(--shadow);padding:clamp(1.6rem,4vw,2.8rem);max-width:900px;margin:0 auto}
+.dm-card>p{color:var(--muted)}
+.dm-card h3{margin:1.9rem 0 .55rem;font-size:1.22rem}
+.dm-card .lead-in{font-size:1.06rem;color:#1c2a4a}
+.dm-motto{display:flex;flex-wrap:wrap;gap:.6rem;margin:1.9rem 0 .4rem}
+.dm-motto span{padding:.28rem .7rem;border:1px solid #ead9a8;border-radius:999px;background:#fff8e2;font-size:.72rem;letter-spacing:.12em;font-weight:600;color:#5b4a1a}
+.dm-sign{margin-top:2.2rem;padding-top:1.5rem;border-top:1px solid var(--line)}
+.dm-academy{margin:0;font-family:Montserrat,sans-serif;font-weight:800;letter-spacing:.14em;color:var(--navy)}
+.dm-sign .script{font-size:1.6rem;margin:.25rem 0 1rem}
+.dm-name{margin:0;font-family:Montserrat,sans-serif;font-weight:700;font-size:1.08rem;color:var(--navy)}
+.dm-role{margin:.15rem 0 0;color:var(--muted);font-size:.95rem}
 </style>
 </head>
 <body>
@@ -411,6 +424,7 @@ footer ul a{transition:.2s}
     <ul class="menu" id="menu">
       <li><a href="#home" class="active">Home</a></li>
       <li><a href="#about">About</a></li>
+          <li><a href="#director">Director's Message</a></li>
       <li><a href="#programs">Programs</a></li>
       <li><a href="#results">Results</a></li>
       <li><a href="#tests">Test Sessions</a></li>
@@ -483,7 +497,63 @@ footer ul a{transition:.2s}
   </div>
 </section>
 
-<!-- PROGRAMS -->
+  <!-- DIRECTOR'S MESSAGE -->
+  <section class="section director" id="director">
+    <div class="container">
+      <div class="section-head rv">
+        <span class="eyebrow">From The Director</span>
+        <h2>Director's Message</h2>
+        <div class="bar"></div>
+        <p>A message from the Director of Wings Academy Multan.</p>
+      </div>
+      <div class="dm-card rv">
+        <p class="lead-in">Welcome to Wings Academy Multan, where academic excellence, discipline, dedication, and innovation form the foundation of our educational philosophy.</p>
+        <p>At Wings Academy Multan, we firmly believe that every student has the potential to achieve extraordinary success when provided with quality education, expert guidance, a well-structured academic system, and a motivating learning environment.</p>
+        <p>Our vision is to develop confident, knowledgeable, disciplined, and responsible individuals who are prepared not only to excel in board examinations but also to face future academic and professional challenges with confidence.</p>
+        <h3>Dedicated Faculty for Federal and Punjab Boards</h3>
+        <p>One of the distinguishing features of Wings Academy Multan is our separate and dedicated teaching faculty for Federal Board (FBISE) and Punjab Board students.</p>
+        <p>We understand that both educational boards have distinct curricula, assessment frameworks, examination patterns, and academic requirements. Therefore, our specialized faculty members provide board-specific instruction, conceptual guidance, and examination preparation tailored to the needs of their respective students.</p>
+        <p>This approach ensures that every student receives focused attention and appropriate academic support.</p>
+        <h3>Separate and Comprehensive Testing Systems</h3>
+        <p>To maintain high academic standards, Wings Academy Multan operates independent and well-structured testing systems for Federal Board and Punjab Board students.</p>
+        <p>Our testing programmes are designed according to the relevant board's syllabus, assessment framework, question-paper pattern, and examination requirements.</p>
+        <p>Our academic assessment system emphasizes:</p>
+        <ul class="checks">
+          <li><svg class="ic gold"><use href="#i-check"/></svg><span><b>Board-Specific Test Sessions:</b> Separate testing schedules and examination papers for Federal and Punjab Boards.</span></li>
+          <li><svg class="ic gold"><use href="#i-check"/></svg><span><b>Concept-Based Assessment:</b> Questions designed to assess knowledge, understanding, analytical thinking, and application.</span></li>
+          <li><svg class="ic gold"><use href="#i-check"/></svg><span><b>Regular Performance Evaluation:</b> Continuous monitoring of students' academic progress and identification of learning gaps.</span></li>
+          <li><svg class="ic gold"><use href="#i-check"/></svg><span><b>Personalized Academic Guidance:</b> Targeted support and improvement strategies based on individual performance.</span></li>
+          <li><svg class="ic gold"><use href="#i-check"/></svg><span><b>Intensive Board Examination Preparation:</b> Systematic revision, practice examinations, and effective paper-attempting techniques.</span></li>
+          <li><svg class="ic gold"><use href="#i-check"/></svg><span><b>Super Sections and Advanced Testing:</b> Specialized preparation opportunities for students aiming to achieve exceptional academic results and board positions.</span></li>
+        </ul>
+        <h3>Our Commitment to Academic Excellence</h3>
+        <p>Through experienced faculty, concept-based teaching, regular assessments, disciplined learning, and continuous academic monitoring, we strive to create an environment where students are inspired to perform at their best.</p>
+        <p>We believe that outstanding results are not achieved by chance; they are the outcome of consistent effort, effective planning, quality teaching, and determination.</p>
+        <h3>A Message to Our Students</h3>
+        <p><b>Dear Students,</b></p>
+        <p>Your academic journey requires commitment, discipline, consistency, and a willingness to improve.</p>
+        <p>Success is not simply about studying harder; it is about studying smarter, understanding concepts, managing time effectively, and learning from every mistake.</p>
+        <p>Set ambitious goals, remain focused, respect your teachers, and approach every examination as an opportunity to demonstrate your progress.</p>
+        <p>Your dedication today will shape your achievements tomorrow.</p>
+        <h3>A Message to Respected Parents</h3>
+        <p><b>Dear Parents,</b></p>
+        <p>Your trust, encouragement, and cooperation are invaluable to us.</p>
+        <p>We recognize that academic success is a shared responsibility among students, teachers, parents, and the institution. We therefore encourage active parental involvement, regular communication, and continuous support for students' educational development.</p>
+        <p>Together, we can help our children develop the knowledge, confidence, discipline, and determination required for lasting success.</p>
+        <h3>Our Vision for the Future</h3>
+        <p>At Wings Academy Multan, our mission extends beyond producing excellent examination results. We aim to establish a culture of academic excellence, character development, intellectual curiosity, and lifelong learning.</p>
+        <p>With dedicated board-specific faculty, separate testing systems, comprehensive academic planning, and an unwavering commitment to quality education, we continue striving to set higher standards of educational achievement.</p>
+        <div class="motto dm-motto"><span>Our Vision Is Excellence</span><span>Our Mission Is Quality Education</span><span>Our Commitment Is Every Student's Success</span></div>
+        <div class="dm-sign">
+          <p class="dm-academy">WINGS ACADEMY MULTAN</p>
+          <div class="script">Go Beyond The Limits</div>
+          <p class="dm-name">Muhammad Hamza Naveed</p>
+          <p class="dm-role">Director, Wings Academy Multan</p>
+        </div>
+      </div>
+    </div>
+  </section>
+  <!-- PROGRAMS -->
 <section class="section programs" id="programs">
   <div class="container">
     <div class="section-head rv">
@@ -756,7 +826,7 @@ footer ul a{transition:.2s}
     </div>
     <div>
       <h5>Quick Links</h5>
-      <ul><li><a href="#about">About Us</a></li><li><a href="#programs">Programs</a></li><li><a href="#results">Results 2026</a></li><li><a href="#tests">Test Sessions</a></li><li><a href="#gallery">Gallery</a></li><li><a href="#admission">Admissions</a></li></ul>
+      <ul><li><a href="#about">About Us</a></li><li><a href="#director">Director's Message</a></li><li><a href="#programs">Programs</a></li><li><a href="#results">Results 2026</a></li><li><a href="#tests">Test Sessions</a></li><li><a href="#gallery">Gallery</a></li><li><a href="#admission">Admissions</a></li></ul>
     </div>
     <div>
       <h5>Programs</h5>
