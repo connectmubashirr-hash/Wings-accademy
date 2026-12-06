@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Our Staff | Wings Academy Multan</title>
+<meta name="description" content="Meet the staff of Wings Academy Multan — the leading team of Punjab & Federal Board teachers. Go Beyond The Limits.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@600;700;800;900&family=Open+Sans:wght@400;600;700&family=Playfair+Display:ital,wght@1,600&display=swap" rel="stylesheet">
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+:root{--navy:#0b1e3f;--navy2:#122a56;--gold:#d4a017;--gold2:#b8860b;--ink:#1c2a4a;--muted:#5a6a86;--line:#e6eaf2;--bg:#f6f8fc;--radius:16px;--shadow:0 10px 30px rgba(11,30,63,.10)}
+html{scroll-behavior:smooth}
+body{font-family:'Open Sans',Arial,sans-serif;color:#22314e;background:#fff;line-height:1.6}
+a{color:inherit;text-decoration:none}
+img{max-width:100%;display:block}
+.container{width:min(1180px,92%);margin:0 auto}
+h1,h2,h3{font-family:Montserrat,Arial,sans-serif;color:var(--navy);line-height:1.2}
+.script{font-family:'Playfair Display',serif;font-style:italic;color:var(--gold2)}
+.ic{width:1.05em;height:1.05em;vertical-align:-.18em;flex:none}
+/* topbar */
+.topbar{background:var(--navy);color:#dbe4f5;font-size:.83rem}
+.topbar .container{display:flex;justify-content:space-between;gap:1rem;padding:.45rem 0;flex-wrap:wrap}
+.topbar .container>div{display:flex;align-items:center;gap:.45rem}
+.topbar a:hover{color:#fff}
+/* header */
+header{position:sticky;top:0;z-index:50;background:rgba(255,255,255,.96);backdrop-filter:blur(8px);border-bottom:1px solid var(--line);transition:box-shadow .25s}
+header.scrolled{box-shadow:0 6px 24px rgba(11,30,63,.10)}
+.nav{display:flex;align-items:center;gap:1.4rem;padding:.65rem 0}
+.logo{display:flex;align-items:center;gap:.6rem}
+.logo img{width:52px;height:52px;border-radius:50%;object-fit:cover}
+.logo-txt{font-family:Montserrat,sans-serif;font-weight:800;color:var(--navy);line-height:1.05;font-size:1.15rem;letter-spacing:.02em}
+.logo-txt b{color:var(--gold2)}
+.logo-txt small{display:block;font-size:.6rem;letter-spacing:.22em;color:var(--muted);font-weight:700}
+.menu{display:flex;gap:1.1rem;list-style:none;margin-left:auto}
+.menu a{font-weight:600;font-size:.92rem;color:var(--ink);padding:.35rem 0;border-bottom:2px solid transparent}
+.menu a:hover,.menu a.active{color:var(--gold2);border-color:var(--gold)}
+.cta-btn{background:var(--navy);color:#fff;font-family:Montserrat,sans-serif;font-weight:700;font-size:.9rem;padding:.6rem 1.15rem;border-radius:999px;white-space:nowrap}
+.cta-btn:hover{background:var(--gold2)}
+.nav-toggle{display:none;background:none;border:0;font-size:1.6rem;cursor:pointer;color:var(--navy);margin-left:auto}
+/* buttons */
+.btn{display:inline-flex;align-items:center;gap:.5rem;padding:.85rem 1.6rem;border-radius:999px;font-family:Montserrat,sans-serif;font-weight:700}
+.btn-gold{background:linear-gradient(135deg,var(--gold),#f0c040);color:#20180a;box-shadow:0 8px 20px rgba(212,160,23,.35)}
+.btn-gold:hover{filter:brightness(.96)}
+/* sections */
+.section{padding:clamp(3.5rem,8vw,5.5rem) 0}
+.section-head{max-width:760px;margin:0 auto 2.6rem;text-align:center}
+.eyebrow{display:inline-block;font-size:.78rem;font-weight:700;letter-spacing:.22em;text-transform:uppercase;color:var(--gold2);margin-bottom:.6rem}
+.section-head h2{font-size:clamp(1.8rem,4vw,2.5rem);font-weight:800}
+.bar{width:64px;height:4px;background:var(--gold);border-radius:4px;margin:1rem auto}
+.section-head p{color:var(--muted)}
+/* staff */
+.gal{position:relative;border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow)}
+.gal img{width:100%;height:100%;object-fit:cover}
+.gal figcaption{position:absolute;left:0;right:0;bottom:0;padding:.8rem 1rem;background:linear-gradient(transparent,rgba(5,12,30,.85));color:#fff;font-weight:600;font-size:.95rem}
+.staff-photo{max-width:720px;margin:0 auto}
+.staff-photo img{height:auto}
+.staff-note{max-width:720px;margin:1.6rem auto 0;text-align:center;color:var(--muted)}
+.staff-cta{margin-top:2rem;text-align:center}
+/* footer */
+footer{background:var(--navy);color:#c6d2e8}
+.f-grid{display:grid;grid-template-columns:1.2fr .8fr .8fr 1.1fr;gap:2.2rem;padding:3.2rem 0 2.2rem}
+.f-col h4{color:#fff;font-family:Montserrat,sans-serif;margin-bottom:1rem}
+.f-col p{font-size:.93rem}
+.f-col .script{font-size:1.25rem;margin-top:.8rem}
+.f-col ul{list-style:none;display:grid;gap:.5rem}
+.f-col ul a:hover{color:#fff}
+.f-contact li{display:flex;gap:.55rem;align-items:flex-start}
+.f-contact .ic{margin-top:.2rem}
+.social{display:flex;gap:.6rem;margin-top:1.1rem}
+.social a{display:grid;place-items:center;width:38px;height:38px;border-radius:50%;background:rgba(255,255,255,.12);color:#fff}
+.social a:hover{background:var(--gold2)}
+.f-bot{border-top:1px solid rgba(255,255,255,.14);text-align:center;padding:1.1rem 0;font-size:.88rem;color:#9fb0cf}
+@media(max-width:960px){.f-grid{grid-template-columns:1fr 1fr}.menu{gap:.7rem}}
+@media(max-width:720px){.menu{display:none;position:absolute;top:100%;left:0;right:0;background:#fff;flex-direction:column;padding:1rem 4%;gap:.2rem;border-bottom:1px solid var(--line);box-shadow:0 16px 30px rgba(11,30,63,.12)}.menu.open{display:flex}.menu a{display:block;padding:.6rem 0;border-bottom:1px solid var(--line)}.nav-toggle{display:block}.cta-btn{display:none}.f-grid{grid-template-columns:1fr}}
+@media(max-width:600px){.topbar .hide-sm{display:none}}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
+<symbol id="i-pin" viewBox="0 0 24 24"><path d="M12 21s-7-6.1-7-11a7 7 0 0 1 14 0c0 4.9-7 11-7 11Zm0-8.5a2.5 2.5 0 1 0 0-5 2.5 2.5 0 0 0 0 5Z" fill="currentColor"/></symbol>
+<symbol id="i-phone" viewBox="0 0 24 24"><path d="M5 4h4l2 5-2.5 1.5a12 12 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2Z" fill="currentColor"/></symbol>
+<symbol id="i-clock" viewBox="0 0 24 24"><path d="M12 2a10 10 0 1 0 0 20 10 10 0 0 0 0-20Zm1 10.6 3 1.7-1 1.7-4-2.3V7h2v5.6Z" fill="currentColor"/></symbol>
+<symbol id="i-mail" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2" fill="none" stroke="currentColor" stroke-width="2"/><path d="m4 7 8 6 8-6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+<symbol id="i-fb" viewBox="0 0 24 24"><path d="M13.5 21v-7h2.5l.5-3h-3V9.1c0-.9.3-1.6 1.7-1.6H17V4.8C16.7 4.7 15.9 4.5 15 4.5c-2.2 0-3.8 1.4-3.8 3.9V11H8.5v3h2.7v7h2.3Z" fill="currentColor"/></symbol>
+<symbol id="i-wa" viewBox="0 0 24 24"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm5.4 14.1c-.2.7-1.3 1.3-1.9 1.4-.5 0-1.1.2-3.7-.8-3.1-1.2-5.1-4.4-5.2-4.6-.2-.2-1.3-1.7-1.3-3.3s.8-2.3 1.1-2.7c.3-.3.7-.4.9-.4h.7c.2 0 .5 0 .7.6l1 2.4c.1.2.1.4 0 .6l-.5.7-.6.6c-.2.2-.4.4-.1.8.3.4 1.1 1.9 2.4 3 1.7 1.5 3.1 2 3.5 2.2.4.2.7.2.9-.1l1.1-1.3c.3-.4.6-.3 1-.1l2.3 1.1c.4.2.6.3.7.4.1.2.1.7-.2 1.1Z" fill="currentColor"/></symbol>
+</defs></svg>
+<div class="topbar">
+  <div class="container">
+    <div><svg class="ic"><use href="#i-pin"/></svg><span>Tounsa Street, Ameer Abad Colony, Multan</span></div>
+    <div><svg class="ic"><use href="#i-phone"/></svg><a href="tel:+923067318555">0306-7318555</a><span class="hide-sm">&nbsp;·&nbsp;<svg class="ic"><use href="#i-clock"/></svg> Morning &amp; Evening</span></div>
+  </div>
+</div>
+<header id="hdr">
+  <div class="container nav">
+    <a class="logo" href="index.html" aria-label="Wings Academy home"><img src="img/logo.png" alt="Wings Academy logo"><span class="logo-txt">WINGS <b>ACADEMY</b><small>MULTAN · GO BEYOND THE LIMITS</small></span></a>
+    <button class="nav-toggle" id="navToggle" aria-label="Menu" aria-expanded="false">☰</button>
+    <nav aria-label="Main">
+      <ul class="menu" id="menu">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="index.html#about">About</a></li>
+        <li><a href="index.html#director">Director's Message</a></li>
+        <li><a href="staff.html" class="active">Staff</a></li>
+        <li><a href="index.html#programs">Programs</a></li>
+        <li><a href="index.html#results">Results</a></li>
+        <li><a href="index.html#sessions">Test Sessions</a></li>
+        <li><a href="index.html#gallery">Gallery</a></li>
+        <li><a href="index.html#contact">Contact</a></li>
+      </ul>
+    </nav>
+    <a class="cta-btn" href="index.html#admission">Apply Now</a>
+  </div>
+</header>
+<main>
+  <!-- STAFF -->
+  <section class="section" id="staff">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">Meet The Team</span>
+        <h2>Our Staff</h2>
+        <div class="bar"></div>
+        <p>A leading team of Punjab &amp; Federal Board teachers with years of experience and a record of outstanding results.</p>
+      </div>
+      <figure class="gal staff-photo">
+        <img src="img/team.jpg" alt="Wings Academy leading team of Punjab &amp; Federal Board">
+        <figcaption>Leading Team of Punjab &amp; Federal Board</figcaption>
+      </figure>
+      <p class="staff-note">Separate and dedicated teaching faculty for Federal Board (FBISE) and Punjab Board students.</p>
+      <div class="staff-cta"><a class="btn btn-gold" href="index.html#admission">Apply Now</a></div>
+    </div>
+  </section>
+</main>
+<footer>
+  <div class="container f-grid">
+    <div class="f-col">
+      <h4>Wings Academy Multan</h4>
+      <p>Separate Punjab &amp; Federal Board faculty, board-specific testing, and focused preparation from 9th to 2nd Year — morning &amp; evening.</p>
+      <p class="script">Go Beyond The Limits</p>
+    </div>
+    <div class="f-col">
+      <h4>Quick Links</h4>
+      <ul><li><a href="index.html#about">About Us</a></li><li><a href="index.html#director">Director's Message</a></li><li><a href="staff.html">Our Staff</a></li><li><a href="index.html#programs">Programs</a></li><li><a href="index.html#results">Results</a></li><li><a href="index.html#sessions">Test Sessions</a></li><li><a href="index.html#admission">Admission</a></li></ul>
+    </div>
+    <div class="f-col">
+      <h4>Programs</h4>
+      <ul><li>9th &amp; 10th — Punjab Board</li><li>9th &amp; 10th — Federal Board</li><li>1st Year — FBISE</li><li>2nd Year — FBISE</li><li>Evening Classes</li></ul>
+    </div>
+    <div class="f-col">
+      <h4>Contact</h4>
+      <ul class="f-contact">
+        <li><svg class="ic"><use href="#i-pin"/></svg><span>Tounsa Street, Ameer Abad Colony, Multan</span></li>
+        <li><svg class="ic"><use href="#i-phone"/></svg><a href="tel:+923067318555">0306-7318555</a></li>
+        <li><svg class="ic"><use href="#i-mail"/></svg><a href="mailto:wingsacademymultan1@gmail.com">wingsacademymultan1@gmail.com</a></li>
+        <li><svg class="ic"><use href="#i-clock"/></svg><span>Morning &amp; Evening Classes</span></li>
+      </ul>
+      <div class="social">
+        <a href="https://www.facebook.com/wingsacademymultan/" target="_blank" rel="noopener" aria-label="Facebook"><svg class="ic"><use href="#i-fb"/></svg></a>
+        <a href="https://wa.me/923067318555" target="_blank" rel="noopener" aria-label="WhatsApp"><svg class="ic"><use href="#i-wa"/></svg></a>
+      </div>
+    </div>
+  </div>
+  <div class="f-bot">© <span id="yr"></span> Wings Academy Multan · Go Beyond The Limits</div>
+</footer>
+<script>
+const hdr=document.getElementById('hdr');
+addEventListener('scroll',()=>{hdr.classList.toggle('scrolled',scrollY>10)},{passive:true});
+const nt=document.getElementById('navToggle'),menu=document.getElementById('menu');
+nt.addEventListener('click',()=>{const o=menu.classList.toggle('open');nt.setAttribute('aria-expanded',o);nt.textContent=o?'✕':'☰'});
+menu.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>{menu.classList.remove('open');nt.setAttribute('aria-expanded','false');nt.textContent='☰'}));
+document.getElementById('yr').textContent=new Date().getFullYear();
+</script>
+</body>
+</html>
